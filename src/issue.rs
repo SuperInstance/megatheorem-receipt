@@ -390,15 +390,11 @@ fn derive_from_parts(
 }
 
 fn yaml_union_printed(partition: &Partition, part_body: &str) -> bool {
-    for m in &partition.yaml_megatheorems {
-        if !part_body.contains(m) {
-            return false;
-        }
-    }
-    if !partition.yaml_unused_by_main.is_empty() && !part_body.contains("both-lists") {
-        return false;
-    }
-    true
+    partition
+        .yaml_megatheorems
+        .iter()
+        .all(|m| part_body.contains(m))
+        && (partition.yaml_unused_by_main.is_empty() || part_body.contains("both-lists"))
 }
 
 fn render_union(p: &Partition) -> String {
