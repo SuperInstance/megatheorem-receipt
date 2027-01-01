@@ -1,0 +1,8 @@
+version: "v0.4"
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+    - "PaperLib.Demo.appendix_fact"
+  sorry_count: 0

@@ -1,0 +1,25 @@
+[package]
+name = "megatheorem-receipt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+publish = false
+description = "Axiom-partition receipt for one formal-papers work directory: Lean core three, declared PaperLib megatheorem, and undeclared extra."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/megatheorem-receipt"
+readme = "README.md"
+keywords = ["lean", "formal-proof", "receipts", "verification", "mathlib"]
+categories = ["cryptography", "science"]
+
+[dependencies]
+honest-core = "=0.1.2"
+lean-trust-scan = "=0.1.6"
+manifest-audit-verifier = "=0.1.1"
+receipt-ledger = "=0.1.0"
+
+[lib]
+name = "megatheorem_receipt"
+path = "src/lib.rs"
+
+# Standalone: never pulled into a parent workspace.
+[workspace]

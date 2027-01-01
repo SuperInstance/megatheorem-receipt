@@ -1,0 +1,8 @@
+version: "v0.4"
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+    - "cheat_ax"
+  sorry_count: 0
